@@ -1,0 +1,158 @@
+{
+  "python": "3.13.18",
+  "scikit_learn": "1.10.0",
+  "reviews": 22639,
+  "parts": {
+    "train": {
+      "reviews": 11887,
+      "negative": 1420,
+      "products": 663
+    },
+    "validation": {
+      "reviews": 3966,
+      "negative": 474,
+      "products": 226
+    },
+    "test": {
+      "reviews": 3963,
+      "negative": 475,
+      "products": 218
+    }
+  },
+  "cutoff": 0.4591681664171556,
+  "validation": {
+    "accuracy": 0.9531013615733737,
+    "negative_found": 0.8502109704641351,
+    "flags_correct": 0.777992277992278,
+    "share_flagged": 0.13061018658598084
+  },
+  "test": {
+    "Always say positive": {
+      "accuracy": 0.8801413070905879,
+      "negative_found": 0.0,
+      "flags_correct": null,
+      "share_flagged": 0.0
+    },
+    "VADER, standard cut-off": {
+      "accuracy": 0.8970476911430735,
+      "negative_found": 0.25894736842105265,
+      "flags_correct": 0.6871508379888268,
+      "share_flagged": 0.04516780217007318,
+      "average_precision": 0.5310002948169996
+    },
+    "VADER, cut-off tuned": {
+      "accuracy": 0.6929094120615695,
+      "negative_found": 0.848421052631579,
+      "flags_correct": 0.2603359173126615,
+      "share_flagged": 0.3906131718395155,
+      "average_precision": 0.5310002948169996
+    },
+    "Model trained on VADER's labels": {
+      "accuracy": 0.9101690638405249,
+      "negative_found": 0.32421052631578945,
+      "flags_correct": 0.8148148148148148,
+      "share_flagged": 0.04769114307342922,
+      "average_precision": 0.6689331718846466
+    },
+    "This model": {
+      "accuracy": 0.9449911683068383,
+      "negative_found": 0.8673684210526316,
+      "flags_correct": 0.7266313932980599,
+      "share_flagged": 0.14307342922028765,
+      "average_precision": 0.8683892646085591
+    }
+  },
+  "test_range_95": {
+    "negative_found": [
+      0.8348389355742297,
+      0.8936783995875817
+    ],
+    "flags_correct": [
+      0.6914799054373523,
+      0.760459703979448
+    ]
+  },
+  "old_way_accuracy_against_vader": 0.9558415341912693,
+  "old_way_always_positive_against_vader": 0.9530658591975776,
+  "flagged_by_stars": {
+    "1": 0.9272727272727272,
+    "2": 0.8354838709677419,
+    "3": 0.5901060070671378,
+    "4": 0.11416921508664628,
+    "5": 0.017151974471479856
+  },
+  "text_choices": {
+    "Single words, common words removed": {
+      "mean": 0.8054466490658632,
+      "folds": [
+        0.7695347230132574,
+        0.8208183943972513,
+        0.7924991517755958,
+        0.8363241238548144,
+        0.8080568522883972
+      ]
+    },
+    "Single words, all kept": {
+      "mean": 0.826765938484084,
+      "folds": [
+        0.7898773297014804,
+        0.8328642028755113,
+        0.8167423100996363,
+        0.8508815061705347,
+        0.8434643435732571
+      ]
+    },
+    "Words and pairs, common words removed": {
+      "mean": 0.831944399316918,
+      "folds": [
+        0.8039185953223658,
+        0.8411562072603072,
+        0.8201704333725057,
+        0.8660857913427562,
+        0.8283909692866552
+      ]
+    },
+    "Words and pairs, all kept": {
+      "mean": 0.8559316996160046,
+      "folds": [
+        0.823162884448967,
+        0.8719921611045915,
+        0.8419534389053153,
+        0.8765044923129695,
+        0.8660455213081798
+      ]
+    }
+  },
+  "topic_check": {
+    "Size and length": {
+      "labelled": 56,
+      "flags_correct": 0.9347826086956522,
+      "found": 0.7678571428571429
+    },
+    "Shape and look": {
+      "labelled": 51,
+      "flags_correct": 0.9148936170212766,
+      "found": 0.8431372549019608
+    },
+    "Fabric and comfort": {
+      "labelled": 26,
+      "flags_correct": 0.8421052631578947,
+      "found": 0.6153846153846154
+    },
+    "Quality and wear": {
+      "labelled": 29,
+      "flags_correct": 0.84,
+      "found": 0.7241379310344828
+    },
+    "Not like the picture": {
+      "labelled": 22,
+      "flags_correct": 0.6363636363636364,
+      "found": 0.3181818181818182
+    },
+    "Price": {
+      "labelled": 8,
+      "flags_correct": 1.0,
+      "found": 0.875
+    }
+  }
+}
